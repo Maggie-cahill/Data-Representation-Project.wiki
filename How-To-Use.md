@@ -6,7 +6,7 @@ Welcome to Check List! This a MERN stack web application for managing household,
 ## Page Overviews & Instructions
 
 ### Welcome
-The "Welcome" page is the first view the application will open. It greets the users to Checklist and permits the following actions:
+The "Welcome" page will be the first interface presented. It greets the users and permits the following actions:
 - Select the "View List" button to be navigated to the "To-Do List" page.
 - Select the "Add Task" button to be taken to the "Add Task" page.
 - Navigate to either of the previously mentioned pages through the navigation bar.
