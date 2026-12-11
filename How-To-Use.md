@@ -1,38 +1,47 @@
-# Check List User Guide  
+# Check List User Guide
+
 Welcome to Check List! We are a MERN stack web application for managing household, career, and personal responsibilities. In the application, users can add tasks with an associated category, priority, and due date. As the user adds tasks, they may view them in the list, tick them off to mark as complete, view the details of each task, or delete them permanently from the collection.
 
-## Page Descriptors
-![alt](url)
-**Welcome Page**
+## Page Overviews & Instructions
+
+### Welcome Page
 - First page the application will open.
-- Select the "View Tasks" button to be navigated to the to-do list page.
+- Select the "View List" button to be navigated to the to-do list page.
 - Select the "Add Task" button to be navigated to the add task page.
 - You may also navigate to them through the navigation bar!
 
-![alt](url)
-**To Do List**
+<img width="641" alt="welcomepage" src="https://github.com/user-attachments/assets/9e049d43-01ba-4d73-a5da-7ab17671b585" />
+
+### To Do List
 If you decide to navigate to "To Do List", it will initially show all incomplete tasks in a compact list displaying the title and due date. However, you may perform the following actions on these listed tasks if you wish.
 - Select the **To Do** and **Completed Tasks** tabs to switch between lists.
 - Click the circle on a listed task to mark it as complete (it will be moved to the **Completed Tasks** area once you do).
 - Click a card to open and view its additional details (navigate to the additional details page).
 
+<img width="541"  alt="ToDoListIncomplete" src="https://github.com/user-attachments/assets/86a9c4df-1426-4442-9d12-43985c148014" />
+<img width="541"  alt="ToDoListComplete" src="https://github.com/user-attachments/assets/1e6f3b34-c006-44b0-ba3a-4cd7368a4e90" />
 
-![alt](url)
-**Task Details**
-If you select a listed task from the "To Do List", it will open up the "Task Details" page. This area provides some additional details and functionalities for the chosen task. 
+
+### Task Details
+If you select a listed task from the "To Do List", it will open up the "Task Details" page. This area provides some additional details and functionalities for the chosen task.
 - Shows the title, category icon, category, due date, and priority.
 - Click "Delete Task" to remove the task permanently. Afterward, you're taken back to the updated "To Do List".
 
+<img width="541"  alt="TaskDetails" src="https://github.com/user-attachments/assets/77897f3b-317f-47b9-829f-445fa88e80c1" />
 
-![alt](url)
-**Add Task**
+
+### Add Task
 The "Add Task" page allows you to input your task details and post them to the "To Do List". To save a task, perform the following steps:
 1. Enter a title.
-2. Choose a category (education, career, finances, healthcare, home maintenance).
+2. Choose a category (education, career, finances, health, home maintenance).
 3. Pick a due date.
 4. Choose a priority (low, medium or high).
 5. Click **Submit**. You are taken back to the "To Do List" where your new task should now be displayed.
 
+<img width="541"  alt="AddTaskFilled" src="https://github.com/user-attachments/assets/6e469b6f-590d-4268-8599-0fddfb033832" />
+<img width="541"  alt="ToDoListAddedCirlced" src="https://github.com/user-attachments/assets/1e828848-84e2-42b3-bb20-77a7792758f5" />
 
 
 
+### Conclusion
+Thank you for using Checklist!
