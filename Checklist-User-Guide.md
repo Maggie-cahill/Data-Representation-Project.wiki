@@ -87,6 +87,9 @@ The "Add Task" page allows you to input your task details and post them to the "
 3. In the second terminal, run "npm run dev"
 4. Open the application by typing in the link to the app (http://localhost:5173) in your browser.
 
+<br>
+
+<br>
 
 ### Conclusion
 Thank you for using Checklist!
