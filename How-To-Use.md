@@ -69,7 +69,7 @@ The "Add Task" page allows you to input your task details and post them to the "
 
 <br>
 
-<img width="400"  alt="AddTaskFilled" src="https://github.com/user-attachments/assets/6e469b6f-590d-4268-8599-0fddfb033832" />
+<img width="410"  alt="AddTaskFilled" src="https://github.com/user-attachments/assets/6e469b6f-590d-4268-8599-0fddfb033832" />
 <img width="400"  alt="ToDoListAddedCirlced" src="https://github.com/user-attachments/assets/1e828848-84e2-42b3-bb20-77a7792758f5" />
 
 <br>
