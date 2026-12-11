@@ -48,7 +48,7 @@ If you select a listed task from the "To Do List", it will open up the "Task Det
 
 <br>
 
-<img width="450"  alt="TaskDetails" src="https://github.com/user-attachments/assets/77897f3b-317f-47b9-829f-445fa88e80c1" />
+<img width="470"  alt="TaskDetails" src="https://github.com/user-attachments/assets/77897f3b-317f-47b9-829f-445fa88e80c1" />
 
 <br>
 
@@ -69,7 +69,7 @@ The "Add Task" page allows you to input your task details and post them to the "
 
 <br>
 
-<img width="410"  alt="AddTaskFilled" src="https://github.com/user-attachments/assets/6e469b6f-590d-4268-8599-0fddfb033832" />
+<img width="405"  alt="AddTaskFilled" src="https://github.com/user-attachments/assets/6e469b6f-590d-4268-8599-0fddfb033832" />
 <img width="400"  alt="ToDoListAddedCirlced" src="https://github.com/user-attachments/assets/1e828848-84e2-42b3-bb20-77a7792758f5" />
 
 <br>
