@@ -1,4 +1,4 @@
-# Check List User Guide
+# Checklist User Guide
 
 Welcome to Check List! This a MERN stack web application for managing household, career, and personal responsibilities. In the application, users can add tasks with an associated category, priority, and due date. Once the user adds a task, they may view it in the list, tick it off to mark as complete, view additional details about it, or delete it permanently from the collection.
 
