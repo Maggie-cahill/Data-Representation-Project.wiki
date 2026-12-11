@@ -27,7 +27,7 @@ The "Welcome" page will be the first interface presented. It greets the users an
 If you decide to navigate to "To Do List", it will initially show all incomplete tasks in a compact list displaying the title and due date. However, you may perform the following actions on these listed tasks if you wish.
 - Select the **To Do** and **Completed Tasks** tabs to switch between lists.
 - Click the circle on a listed task to mark it as complete (it will be moved to the **Completed Tasks** area once you do).
-- Click a card to open and view its additional details (navigate to the additional details page).
+- Click a task to open and view its additional details (navigate to the additional details page).
 
 <br>
 
