@@ -91,5 +91,5 @@ The "Add Task" page allows you to input your task details and post them to the "
 
 <br>
 
-### Conclusion
+## Conclusion
 Thank you for using Checklist!
