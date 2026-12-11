@@ -2,6 +2,7 @@
 
 Welcome to Check List! We are a MERN stack web application for managing household, career, and personal responsibilities. In the application, users can add tasks with an associated category, priority, and due date. As the user adds tasks, they may view them in the list, tick them off to mark as complete, view the details of each task, or delete them permanently from the collection.
 
+
 ## Page Overviews & Instructions
 
 ### Welcome Page
@@ -10,7 +11,17 @@ Welcome to Check List! We are a MERN stack web application for managing househol
 - Select the "Add Task" button to be navigated to the add task page.
 - You may also navigate to them through the navigation bar!
 
-<img width="641" alt="welcomepage" src="https://github.com/user-attachments/assets/9e049d43-01ba-4d73-a5da-7ab17671b585" />
+<br>
+
+
+<img width="500"  alt="welcomepage" src="https://github.com/user-attachments/assets/974dfc8d-3edf-4645-8af8-79cad8f02012" />
+
+<br>
+
+<br>
+
+<br>
+
 
 ### To Do List
 If you decide to navigate to "To Do List", it will initially show all incomplete tasks in a compact list displaying the title and due date. However, you may perform the following actions on these listed tasks if you wish.
@@ -18,8 +29,16 @@ If you decide to navigate to "To Do List", it will initially show all incomplete
 - Click the circle on a listed task to mark it as complete (it will be moved to the **Completed Tasks** area once you do).
 - Click a card to open and view its additional details (navigate to the additional details page).
 
-<img width="541"  alt="ToDoListIncomplete" src="https://github.com/user-attachments/assets/86a9c4df-1426-4442-9d12-43985c148014" />
-<img width="541"  alt="ToDoListComplete" src="https://github.com/user-attachments/assets/1e6f3b34-c006-44b0-ba3a-4cd7368a4e90" />
+<br>
+
+<img width="400"  alt="ToDoListIncomplete" src="https://github.com/user-attachments/assets/86a9c4df-1426-4442-9d12-43985c148014" />
+<img width="400"  alt="ToDoListComplete" src="https://github.com/user-attachments/assets/1e6f3b34-c006-44b0-ba3a-4cd7368a4e90" />
+
+<br>
+
+<br>
+
+<br>
 
 
 ### Task Details
@@ -27,7 +46,17 @@ If you select a listed task from the "To Do List", it will open up the "Task Det
 - Shows the title, category icon, category, due date, and priority.
 - Click "Delete Task" to remove the task permanently. Afterward, you're taken back to the updated "To Do List".
 
-<img width="541"  alt="TaskDetails" src="https://github.com/user-attachments/assets/77897f3b-317f-47b9-829f-445fa88e80c1" />
+<br>
+
+<img width="400"  alt="TaskDetails" src="https://github.com/user-attachments/assets/77897f3b-317f-47b9-829f-445fa88e80c1" />
+
+<br>
+
+<br>
+
+<br>
+
+
 
 
 ### Add Task
@@ -38,9 +67,16 @@ The "Add Task" page allows you to input your task details and post them to the "
 4. Choose a priority (low, medium or high).
 5. Click **Submit**. You are taken back to the "To Do List" where your new task should now be displayed.
 
-<img width="541"  alt="AddTaskFilled" src="https://github.com/user-attachments/assets/6e469b6f-590d-4268-8599-0fddfb033832" />
-<img width="541"  alt="ToDoListAddedCirlced" src="https://github.com/user-attachments/assets/1e828848-84e2-42b3-bb20-77a7792758f5" />
+<br>
 
+<img width="400"  alt="AddTaskFilled" src="https://github.com/user-attachments/assets/6e469b6f-590d-4268-8599-0fddfb033832" />
+<img width="400"  alt="ToDoListAddedCirlced" src="https://github.com/user-attachments/assets/1e828848-84e2-42b3-bb20-77a7792758f5" />
+
+<br>
+
+<br>
+
+<br>
 
 
 ### Conclusion
