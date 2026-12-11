@@ -79,9 +79,8 @@ The "Add Task" page allows you to input your task details and post them to the "
 <br>
 
 
-## Page Overviews & Instructions
+## Run the Application
 
-### Run the Application
 1. Clone this repository and run "npm install"
 2. Split terminals so two can run at the same time
 2. Start the server by running "node Backend/server.cjs" in the first terminal
