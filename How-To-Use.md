@@ -43,7 +43,7 @@ If you decide to navigate to "To Do List", it will initially show all incomplete
 
 ### Task Details
 If you select a listed task from the "To Do List", it will open up the "Task Details" page. This area provides some additional details and functionalities for the chosen task.
-- Shows the title, category icon, category, due date, priority, and status.
+- Shows the selected task title, category icon, category, due date, priority, and status.
 - Click "Delete Task" to remove the task permanently. Afterward, you're taken back to the updated "To Do List".
 
 <br>
